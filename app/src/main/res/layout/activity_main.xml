@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="#C62828"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="盯住聊天里的新红包，出现就提醒你"
+            android:textColor="#FF757575"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/text_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFFFF"
+            android:lineSpacingExtra="4dp"
+            android:padding="12dp"
+            android:textColor="#FF424242"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_notification_permission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="① 开启通知读取权限" />
+
+        <Button
+            android:id="@+id/btn_accessibility_permission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="② 开启屏幕扫描（可选）" />
+
+        <Button
+            android:id="@+id/btn_overlay_permission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="③ 开启悬浮窗权限" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="总开关"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <Switch
+            android:id="@+id/switch_enabled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="启用红包提醒"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="提醒方式"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <Switch
+            android:id="@+id/switch_notification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="读通知栏（后台可用）"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <Switch
+            android:id="@+id/switch_screen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="读屏幕内容（需无障碍）"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <Switch
+            android:id="@+id/switch_sound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="响铃"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <Switch
+            android:id="@+id/switch_vibrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="震动"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <Switch
+            android:id="@+id/switch_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="屏幕顶部悬浮卡片"
+            android:textColor="#FF212121"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="监听范围"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/text_scope"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:padding="12dp"
+            android:textColor="#FF424242"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btn_scope"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="选择要监听的应用" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="识别规则（每行一条，支持正则；留空群名=所有群）"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/edit_include"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:gravity="top|start"
+            android:hint="命中的关键词"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:padding="12dp"
+            android:textColor="#FF212121"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="排除词（避免把“谁抢到了”当成新红包）"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/edit_exclude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:gravity="top|start"
+            android:hint="排除的关键词"
+            android:inputType="textMultiLine"
+            android:minLines="2"
+            android:padding="12dp"
+            android:textColor="#FF212121"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="只看这些群（逗号分隔，留空=全部）"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/edit_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:hint="例如：家人群, 公司福利群"
+            android:inputType="text"
+            android:padding="12dp"
+            android:textColor="#FF212121"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="同一内容去重时间（秒）"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/edit_cooldown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFFFF"
+            android:hint="15"
+            android:inputType="number"
+            android:padding="12dp"
+            android:textColor="#FF212121"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="保存设置" />
+
+        <Button
+            android:id="@+id/btn_test"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="发一条测试提醒" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:lineSpacingExtra="4dp"
+            android:text="说明：本模块只负责“发现并提醒”，不会自动领取红包、不会替你操作聊天应用，也不会改动聊天内容；识别过程全部在本机完成，不联网上传。"
+            android:textColor="#FF9E9E9E"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
